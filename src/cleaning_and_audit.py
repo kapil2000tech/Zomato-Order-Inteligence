@@ -2,10 +2,10 @@
 
 from __future__ import annotations
 
-import os
 import numpy as np
 import pandas as pd
 from scipy import stats
+import os
 from sklearn.model_selection import train_test_split
 
 from src.cleaning import (
