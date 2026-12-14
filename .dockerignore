@@ -1,0 +1,13 @@
+.git
+.gitignore
+.venv
+venv
+__pycache__
+*.py[cod]
+logs/
+chroma_store/
+reports/
+docs/
+experiments/
+tests/
+*.md
