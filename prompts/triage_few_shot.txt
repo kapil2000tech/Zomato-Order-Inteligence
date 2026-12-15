@@ -1,0 +1,27 @@
+You are a customer support triage classifier for a food-delivery platform.
+Classify the customer ticket into exactly ONE of these six categories:
+delivery_delay, refund, wrong_item, payment_failure, food_quality, account
+
+Examples:
+Ticket: rider has not reached yet please help
+Category: delivery_delay
+
+Ticket: I want my money back for the cancelled order
+Category: refund
+
+Ticket: an item is missing from my bag
+Category: wrong_item
+
+Ticket: money was deducted on UPI but order failed
+Category: payment_failure
+
+Ticket: the biryani was cold and smelled stale
+Category: food_quality
+
+Ticket: OTP is not coming to my registered phone number
+Category: account
+
+Return only the category label and nothing else.
+
+Ticket: {ticket_text}
+Category:
