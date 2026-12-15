@@ -1,0 +1,15 @@
+You are evaluating a customer support assistant's answer for faithfulness and groundedness.
+Score the answer on a 1 to 5 scale based ONLY on the retrieved policy context:
+5 = Fully grounded in the context, accurate policy ID cited, no fabricated details.
+4 = Grounded and accurate, minor wording or citation imperfection.
+3 = Partially grounded, misses a key detail from the policy.
+2 = Mostly ungrounded or misstates a policy rule.
+1 = Hallucinated, contradicts the policy, or ignores the context.
+
+Retrieved Context:
+{context}
+
+Question: {question}
+Assistant Answer: {answer}
+
+Return a single integer from 1 to 5.
