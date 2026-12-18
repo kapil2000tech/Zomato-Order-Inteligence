@@ -1,0 +1,7 @@
+# Engineering & Architecture Decision Record
+
+1. **In-Fold Preprocessing (`src/features.py`):** Imputation and scaling are encapsulated inside `sklearn.pipeline.Pipeline` rather than applied to the full dataset, preventing any test-set leakage across Part B and ensuring identical transforms at Part E serving time.
+2. **PR-AUC & Business-Cost Thresholding (Part B Stage 2):** Because cancellations are rare (~6.5%), accuracy is misleading. Models are ranked by 5-fold CV PR-AUC, and the operating threshold `t*` is tuned on out-of-fold training probabilities to minimize asymmetric business cost (`FN = INR 250`, `FP = INR 35`).
+3. **Tabular Champion vs. PyTorch MLP Challenger (Part B Stage 3):** Both are evaluated on the exact same `data/test.csv` orders. The tabular pipeline is served in production for lower CPU latency and native SHAP explainability while `models/cancel_mlp.pt` is retained as a reproducible challenger.
+4. **Hybrid Retrieval + Deterministic Fallbacks (Part D):** Combining BM25 and dense ChromaDB via Reciprocal Rank Fusion (RRF) handles both exact policy IDs (`ZPOL-GC-04`, `ZF-330`) and paraphrased customer queries. Automatic TF-IDF and deterministic stub fallbacks guarantee 100% reproducibility on CPU-only machines.
+5. **Local JSONL Logging & Gitignored Runtime State (Part E):** `logs/predictions.jsonl` and `chroma_store/` are gitignored so the repository stays clean and reproducible from `scripts/partD_build_index.py` and `app/main.py`.
