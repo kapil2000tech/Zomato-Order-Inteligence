@@ -1,4 +1,3 @@
-"""Part D: Evaluate Ticket Triage, Retrieval (a-d), RAG Judge, OOS Refusals, and Guardrails."""
 
 from __future__ import annotations
 
