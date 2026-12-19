@@ -1,7 +1,4 @@
-"""Part E: Release Gates, Feature Drift Detection, Fairness Audit, and Report."""
-
 from __future__ import annotations
-
 import json
 import os
 
