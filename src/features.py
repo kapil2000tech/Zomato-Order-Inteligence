@@ -1,5 +1,3 @@
-"""Shared feature engineering and preprocessing for ETA models."""
-
 from __future__ import annotations
 
 import numpy as np
