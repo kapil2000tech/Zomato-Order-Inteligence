@@ -1,5 +1,3 @@
-"""Part D & E: Support Assistant (Triage, BM25/Dense/Hybrid/Re-ranked RAG, Guardrails)."""
-
 from __future__ import annotations
 
 import json
