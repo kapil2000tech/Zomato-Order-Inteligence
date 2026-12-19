@@ -1,7 +1,4 @@
-"""Part B, Stage 3: PyTorch MLP Challenger for Cancellation Risk."""
-
 from __future__ import annotations
-
 import json
 import os
 from datetime import datetime, timezone
