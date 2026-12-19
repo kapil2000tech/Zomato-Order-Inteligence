@@ -1,7 +1,4 @@
-
-
 from __future__ import annotations
-
 import pandas as pd
 import numpy as np
 MISSING_TRACK_COLS = ["distance_km", "prep_time_min", "rider_load", "weather"]
