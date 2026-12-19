@@ -1,5 +1,3 @@
-"""Part D: Build and persist the local ChromaDB vector index for help_center.json."""
-
 from __future__ import annotations
 
 import json
